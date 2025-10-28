@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Tools for Therapists - Complete Guide Collection</title>
+    <!-- Fonts and styles are now embedded for portability -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        font-size: 16px;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      body {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 32px 20px;
+        position: relative;
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        background-color: #ffffff;
+      }
+
+      .main-header {
+        text-align: center;
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: 3px solid #2980b9;
+      }
+
+      .main-title {
+        color: #2980b9;
+        font-size: 2.5em;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        color: #7f8c8d;
+        font-size: 1.1em;
+        margin-top: 10px;
+      }
+
+      .layout-container {
+        display: flex;
+        gap: 30px;
+        position: relative;
+      }
+
+      .sidebar {
+        width: 280px;
+        position: sticky;
+        top: 20px;
+        height: fit-content;
+        background-color: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-radius: 5px;
+        padding: 20px;
+        flex-shrink: 0;
+      }
+
+      .sidebar h3 {
+        color: #2980b9;
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 1.1em;
+        font-weight: 600;
+      }
+
+      .toc-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .toc-item {
+        margin-bottom: 8px;
+      }
+
+      .toc-link {
+        display: block;
+        padding: 8px 12px;
+        color: #2980b9;
+        text-decoration: none;
+        border-radius: 3px;
+        font-size: 0.9em;
+        transition: background-color 0.2s;
+      }
+
+      .toc-link:hover {
+        background-color: #e3f2fd;
+        text-decoration: none;
+      }
+
+      .main-content {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .chapter {
+        margin-bottom: 60px;
+        padding-bottom: 40px;
+        border-bottom: 2px solid #ecf0f1;
+      }
+
+      .chapter:last-child {
+        border-bottom: none;
+      }
+
+      .chapter-header {
+        background-color: #f8f9fa;
+        padding: 25px;
+        border-left: 5px solid #2980b9;
+        margin-bottom: 30px;
+        border-radius: 0 5px 5px 0;
+      }
+
+      .chapter-number {
+        color: #2980b9;
+        font-size: 1.1em;
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+
+      .chapter-title {
+        color: #2c3e50;
+        font-size: 1.8em;
+        font-weight: 700;
+        margin: 0;
+      }
+
+      .reading-time {
+        color: #7f8c8d;
+        font-size: 0.9em;
+        margin-top: 8px;
+      }
+
+      .chapter h2 {
+        color: #16a085;
+        font-size: 1.4em;
+        font-weight: 600;
+        margin-top: 35px;
+        margin-bottom: 15px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #bdc3c7;
+      }
+
+      .chapter h3 {
+        color: #34495e;
+        font-size: 1.2em;
+        font-weight: 600;
+        margin-top: 25px;
+        margin-bottom: 12px;
+      }
+
+      .intro-box {
+        background-color: #f8f9fa;
+        padding: 25px;
+        border-left: 5px solid #2980b9;
+        margin-bottom: 30px;
+        font-size: 1.1em;
+        font-weight: 500;
+      }
+
+      .highlight-box {
+        background-color: #e8f6f3;
+        border: 1px solid #16a085;
+        border-radius: 5px;
+        padding: 20px;
+        margin: 20px 0;
+      }
+
+      .action-items {
+        background-color: #fff3cd;
+        border-left: 5px solid #f39c12;
+        padding: 20px;
+        margin: 25px 0;
+      }
+
+      .mistakes-box {
+        background-color: #f8d7da;
+        border-left: 5px solid #dc3545;
+        padding: 20px;
+        margin: 25px 0;
+      }
+
+      .youtube-section {
+        background-color: #f0f8ff;
+        border-left: 5px solid #3498db;
+        padding: 20px;
+        margin: 25px 0;
+      }
+
+      .comparison-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 25px 0;
+        background-color: #ffffff;
+        border: 1px solid #dee2e6;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        border: 1px solid #dee2e6;
+        padding: 12px 15px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      .comparison-table th {
+        background-color: #2980b9;
+        color: white;
+        font-weight: 600;
+        text-align: center;
+      }
+
+      .comparison-table tr:nth-child(even) {
+        background-color: #f8f9fa;
+      }
+
+      .back-to-top {
+        display: inline-block;
+        background-color: #2980b9;
+        color: white;
+        padding: 8px 16px;
+        text-decoration: none;
+        border-radius: 4px;
+        font-size: 0.9em;
+        margin-top: 20px;
+      }
+
+      .back-to-top:hover {
+        background-color: #1f77b3;
+        text-decoration: none;
+        color: white;
+      }
+
+      .download-link {
+        display: inline-block;
+        background-color: #28a745;
+        color: white;
+        padding: 8px 16px;
+        text-decoration: none;
+        border-radius: 4px;
+        font-size: 0.9em;
+        margin: 10px 10px 0 0;
+      }
+
+      .download-link:hover {
+        background-color: #218838;
+        text-decoration: none;
+        color: white;
+      }
+
+      a {
+        color: #2980b9;
+        text-decoration: underline;
+      }
+
+      a:hover {
+        color: #1f77b3;
+      }
+
+      ul,
+      ol {
+        margin-bottom: 20px;
+        padding-left: 25px;
+      }
+
+      li {
+        margin-bottom: 8px;
+        line-height: 1.6;
+      }
+
+      strong {
+        color: #2c3e50;
+        font-weight: 600;
+      }
+
+      .footer {
+        margin-top: 60px;
+        padding-top: 30px;
+        border-top: 2px solid #bdc3c7;
+        text-align: center;
+        font-size: 0.9em;
+        color: #7f8c8d;
+      }
+
+      @media (max-width: 768px) {
+        .layout-container {
+          flex-direction: column;
+        }
+
+        .sidebar {
+          position: relative;
+          width: 100%;
+          top: 0;
+        }
+
+        body {
+          padding: 20px 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-header">
+      <h1 class="main-title">AI Tools for Therapists</h1>
+      <p class="subtitle">Complete Guide Collection - 7 Comprehensive Guides with Verified URLs</p>
+    </div>
+
+    <div class="layout-container">
+      <nav class="sidebar">
+        <h3>Table of Contents</h3>
+        <ul class="toc-list">
+          <li class="toc-item">
+            <a href="#guide1" class="toc-link">Guide 1: AI Tools Basics</a>
+          </li>
+          <li class="toc-item">
+            <a href="#guide2" class="toc-link">Guide 2: Your Starter Toolkit</a>
+          </li>
+          <li class="toc-item">
+            <a href="#guide3" class="toc-link">Guide 3: NotebookLM Setup</a>
+          </li>
+          <li class="toc-item">
+            <a href="#guide4" class="toc-link">Guide 4: Client Cases Ethics</a>
+          </li>
+          <li class="toc-item">
+            <a href="#guide5" class="toc-link">Guide 5: Deep Research Tools</a>
+          </li>
+          <li class="toc-item">
+            <a href="#guide6" class="toc-link">Guide 6: Tool Comparison</a>
+          </li>
+          <li class="toc-item">
+            <a href="#guide7" class="toc-link">Guide 7: First Week Plan</a>
+          </li>
+        </ul>
+      </nav>
+
+      <main class="main-content">
+        <section id="guide1" class="chapter">
+          <div class="chapter-header">
+            <div class="chapter-number">Chapter 1</div>
+            <h1 class="chapter-title">AI Tools Basics for Therapists: What You Actually Need to Know</h1>
+            <div class="reading-time">Estimated reading time: 15 minutes</div>
+            <a
+              href="https://page.gensparksite.com/6b6a17d9-e587-4581-a705-0e3da15de8e3/56be5cb9-c5a5-436a-ba2c-c7ae77699c73/docs_agent/saved/Guide_1_AI_Tools_Basics_CORRECTED.html"
+              class="download-link"
+              target="_blank"
+              >Download PDF</a
+            >
+          </div>
+
+          <div class="intro-box">
+            This is a friendly, no-jargon overview of the AI tools you'll actually use in CBT practice. You'll learn
+            what a "chatbot" really is, how document-based tools differ, what "deep research" means, plus simple privacy
+            rules so you can work safely and confidently.
+          </div>
+
+          <h2>What AI chatbots are (in plain language)</h2>
+          <ul>
+            <li>
+              <strong>Chatbot (conversational AI):</strong> a program you chat with in everyday language. It predicts
+              words to answer questions, draft text, or reason through tasks. It's fast and helpful—but can be wrong or
+              biased and may pick up hidden instructions from web pages during browsing ("prompt injection"), so you
+              still need your professional judgment.
+              <a href="https://openai.com/policies/usage-policies/" target="_blank">OpenAI Usage Policies</a>
+            </li>
+            <li>
+              <strong>What it's good at:</strong> brainstorming CBT homework ideas, drafting emails to referrers,
+              outlining a session plan, simplifying psychoeducation handouts.
+            </li>
+            <li>
+              <strong>What it's not good at:</strong> deciding diagnoses, giving personalized clinical advice without
+              full context, or storing confidential client data unless you use a product with appropriate data
+              safeguards.
+            </li>
+          </ul>
+
+          <h2>Three tool types you'll meet</h2>
+          <ul>
+            <li>
+              <strong>1) Conversational AI (general chat):</strong> e.g., ChatGPT (free and Plus). Good for writing
+              help, ideas, explanations. Deep Research adds web evidence reports. Default consumer settings may use your
+              content to improve models unless you opt out; business/enterprise tiers don't.
+              <a href="https://help.openai.com/en/articles/7730893-data-controls-faq" target="_blank"
+                >Data Controls FAQ</a
+              >
+              | <a href="https://openai.com/enterprise-privacy/" target="_blank">Enterprise Privacy</a>
+            </li>
+            <li>
+              <strong>2) Document-based AI (grounded in your files):</strong> e.g., Google NotebookLM. You upload CBT
+              materials; it answers only from those sources and cites them. It doesn't use your personal data to train
+              the product (personal Google Accounts). Daily limits apply on the free tier.
+              <a href="https://support.google.com/notebooklm/?hl=en" target="_blank">NotebookLM Help</a>
+            </li>
+            <li>
+              <strong>3) Research/search tools:</strong> e.g., Perplexity (free/Pro) and Gemini Deep Research. They
+              search the web, read sources, and write evidence-linked summaries. Perplexity Pro is $20/month; free tier
+              exists with lower limits. <a href="https://www.perplexity.ai/" target="_blank">Perplexity AI</a> |
+              <a href="https://gemini.google.com/" target="_blank">Gemini</a>
+            </li>
+          </ul>
+
+          <h2>Data privacy essentials for healthcare professionals (UK/NHS lens)</h2>
+          <ul>
+            <li>
+              <strong>Anonymise first.</strong> If discussing a case, remove names, unique details, and combinations
+              that could re-identify a person. UK ICO guidance: aim for "effectively anonymised" (identification risk
+              sufficiently remote).
+              <a
+                href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/"
+                target="_blank"
+                >ICO Anonymisation Guidance</a
+              >
+            </li>
+            <li>
+              <strong>Know training defaults:</strong>
+              <ul>
+                <li>NotebookLM: "We never use your personal data to train NotebookLM."</li>
+                <li>
+                  ChatGPT consumer (Free/Plus): content may be used to improve models unless you switch off "Improve the
+                  model for everyone."
+                </li>
+                <li>Perplexity: enterprise customers' data isn't used for training; individuals can opt out.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="action-items">
+            <h3>Action items</h3>
+            <ul>
+              <li>Turn on data controls in ChatGPT (disable training) before any sensitive work.</li>
+              <li>Create a "case vignette template" to anonymise consistently.</li>
+              <li>Start a NotebookLM notebook called "CBT Core" and upload your best 10 resources.</li>
+            </ul>
+          </div>
+
+          <div class="mistakes-box">
+            <h3>Common mistakes to avoid</h3>
+            <ul>
+              <li>Pasting identifiable client details into consumer chatbots with training enabled.</li>
+              <li>Treating AI outputs as authoritative clinical advice.</li>
+              <li>Uploading disorganised files; document-based tools work best with tidy sources.</li>
+            </ul>
+          </div>
+
+          <a href="#" class="back-to-top">↑ Back to Top</a>
+        </section>
+
+        <section id="guide2" class="chapter">
+          <div class="chapter-header">
+            <div class="chapter-number">Chapter 2</div>
+            <h1 class="chapter-title">Your Starter Toolkit: Free Tools & When to Pay</h1>
+            <div class="reading-time">Estimated reading time: 12 minutes</div>
+            <a
+              href="https://page.gensparksite.com/6b6a17d9-e587-4581-a705-0e3da15de8e3/d24c3fd8-39a6-4416-893a-7d22893c78fb/docs_agent/saved/Guide_2_Starter_Toolkit_CORRECTED.html"
+              class="download-link"
+              target="_blank"
+              >Download PDF</a
+            >
+          </div>
+
+          <div class="intro-box">
+            You can do a lot for free. This guide confirms exactly what's included, where the limits are, and when it's
+            worth paying. Each tool includes a one-page setup checklist.
+          </div>
+
+          <h2>What you get free with a Google Account</h2>
+          <ul>
+            <li>
+              <strong>15 GB cloud storage</strong> shared across Gmail, Drive and Photos. Enough to start storing CBT
+              handouts, slides, and PDFs.
+              <a href="https://support.google.com/drive/" target="_blank">Google Drive Help</a>
+            </li>
+            <li>
+              <strong>Access to NotebookLM (free tier)</strong> with daily limits.
+              <a href="https://support.google.com/notebooklm/?hl=en" target="_blank">NotebookLM Help</a>
+            </li>
+          </ul>
+
+          <h2>NotebookLM (free tier) — verified features & limits</h2>
+          <ul>
+            <li>
+              <strong>Usage limits (personal account):</strong> up to 100 notebooks, 50 sources per notebook, 200 MB or
+              500,000 words per source, 50 chat queries/day, 3 audio overviews/day.
+            </li>
+            <li><strong>Privacy:</strong> "We never use your personal data to train NotebookLM."</li>
+            <li>
+              <strong>Good for:</strong> grounded Q&A on your CBT materials; study guides; audio overviews for review.
+            </li>
+          </ul>
+
+          <h2>ChatGPT — Free vs Plus (exact comparison)</h2>
+          <ul>
+            <li>
+              <strong>Free:</strong> access to current base model with usage caps; core chat; data controls available.
+            </li>
+            <li>
+              <strong>Plus ($20/month):</strong> faster performance, priority features, Deep Research, improved
+              reasoning modes, higher limits. <a href="https://chatgpt.com/" target="_blank">ChatGPT</a>
+            </li>
+            <li>
+              <strong>Data training:</strong> consumer accounts can opt out of training via Data Controls;
+              Business/Enterprise/API aren't used for training by default.
+            </li>
+          </ul>
+
+          <div class="highlight-box">
+            <h3>Setup checklists</h3>
+            <p><strong>A) Google account (to enable NotebookLM)</strong></p>
+            <ol>
+              <li>Create account at Google.com → "Sign in" → "Create account." Enable 2-Step Verification.</li>
+              <li>Open Drive; create folders: "CBT Handouts," "CBT Protocols," "Supervision."</li>
+              <li>Run Security Check Up monthly.</li>
+            </ol>
+          </div>
+
+          <a href="#" class="back-to-top">↑ Back to Top</a>
+        </section>
+
+        <section id="guide3" class="chapter">
+          <div class="chapter-header">
+            <div class="chapter-number">Chapter 3</div>
+            <h1 class="chapter-title">NotebookLM for Your CBT Resources: Complete Setup Guide</h1>
+            <div class="reading-time">Estimated reading time: 18 minutes</div>
+            <a
+              href="https://page.gensparksite.com/6b6a17d9-e587-4581-a705-0e3da15de8e3/52b69cb2-4f7c-430b-946c-a2457dfaeb71/docs_agent/saved/Guide_3_NotebookLM_CORRECTED.html"
+              class="download-link"
+              target="_blank"
+              >Download PDF</a
+            >
+          </div>
+
+          <div class="intro-box">
+            NotebookLM is your "private CBT librarian." It answers only from the documents you upload and cites the
+            exact passages. Here's how to prepare your files, build your first notebook, and use key features safely.
+          </div>
+
+          <h2>How NotebookLM differs from ChatGPT</h2>
+          <ul>
+            <li>
+              <strong>Grounded responses:</strong> It restricts answers to your sources and cites them, reducing
+              off-topic content.
+            </li>
+            <li>
+              <strong>Privacy:</strong> Personal Google Accounts—"We never use your personal data to train NotebookLM."
+              <a href="https://support.google.com/notebooklm/?hl=en" target="_blank">NotebookLM Help</a>
+            </li>
+            <li>
+              <strong>Limits (free tier):</strong> 100 notebooks, 50 sources/notebook, 200 MB or 500k words/source, 50
+              chat queries/day, 3 audio overviews/day.
+            </li>
+          </ul>
+
+          <h2>Organise your CBT materials before uploading</h2>
+          <p>Create top-level folders (in Drive or locally):</p>
+          <ul>
+            <li><strong>Core protocols:</strong> Beck, Clark & Wells, Barlow, DBT skills, BA manuals.</li>
+            <li><strong>Handouts & worksheets:</strong> psychoeducation, thought records, activity schedules.</li>
+            <li><strong>Supervision & teaching:</strong> slides, case formulations (anonymised), audit tools.</li>
+            <li><strong>Outcome measures & templates:</strong> GAD-7, PHQ-9, CORE-10, session note templates.</li>
+            <li>
+              <strong>Service info:</strong> safeguarding pathways, local referral routes (only non-identifiable).
+            </li>
+          </ul>
+
+          <div class="highlight-box">
+            <h3>Step by step: create your first notebook</h3>
+            <ol>
+              <li>
+                Open <a href="https://notebooklm.google.com/" target="_blank">NotebookLM</a> → New notebook → name it
+                "CBT Core."
+              </li>
+              <li>Add sources: drag PDFs/Docs or paste URLs. Start with 10–15 high-quality items.</li>
+              <li>
+                Click Ask and try: "List five key behavioural activation techniques with brief descriptions and page
+                citations."
+              </li>
+              <li>Use Studio to create outputs (e.g., Study Guide).</li>
+              <li>Generate an Audio Overview: choose 2–3 sources → "Audio Overview." Limit 3/day on free tier.</li>
+            </ol>
+          </div>
+
+          <h2>Five example queries you can use today</h2>
+          <ul>
+            <li>
+              "Explain cognitive restructuring in two levels: client friendly and clinician technical, citing my
+              uploaded sources."
+            </li>
+            <li>
+              "Draft a 20 minute session plan for behaviour experiments for social anxiety, with handouts from my
+              sources."
+            </li>
+            <li>"Summarise the relapse prevention steps across my protocols and highlight overlaps."</li>
+            <li>"Create a one page psychoeducation sheet on rumination with references."</li>
+            <li>"Compare BA vs. CBT I behavioural components using my material; provide a checklist."</li>
+          </ul>
+
+          <a href="#" class="back-to-top">↑ Back to Top</a>
+        </section>
+
+        <section id="guide4" class="chapter">
+          <div class="chapter-header">
+            <div class="chapter-number">Chapter 4</div>
+            <h1 class="chapter-title">Can AI Help With Client Cases? Ethics & Practical Guidance</h1>
+            <div class="reading-time">Estimated reading time: 16 minutes</div>
+            <a
+              href="https://page.gensparksite.com/6b6a17d9-e587-4581-a705-0e3da15de8e3/541c6b71-d916-410c-9e8e-dd3bf71a8145/docs_agent/saved/Guide_4_Client_Cases_Ethics_CORRECTED.html"
+              class="download-link"
+              target="_blank"
+              >Download PDF</a
+            >
+          </div>
+
+          <div class="intro-box">
+            AI can support thinking—offering technique suggestions, evidence overviews, and draft formulations—but it
+            must never replace clinical judgment, supervision, or direct assessment. This guide shows safe, practical
+            use.
+          </div>
+
+          <h2>What AI can appropriately do</h2>
+          <ul>
+            <li>
+              Suggest CBT techniques/frameworks: e.g., activity scheduling steps; exposure hierarchies; relapse
+              prevention checklists.
+            </li>
+            <li>
+              Review and summarise the evidence base: use
+              <a href="https://www.perplexity.ai/" target="_blank">Perplexity</a> or Deep Research with links and
+              citations.
+            </li>
+            <li>
+              Structure thinking: alternative hypotheses, maintenance cycles, or SMART goals based on generic scenarios
+              you provide.
+            </li>
+          </ul>
+
+          <h2>What AI must not replace</h2>
+          <ul>
+            <li>
+              Risk assessment, diagnosis, safeguarding decisions, crisis planning, or any intervention requiring human
+              evaluation.
+            </li>
+          </ul>
+
+          <h2>Anonymisation requirements (clear and simple)</h2>
+          <p>
+            Remove names, initials, dates of birth, exact ages, rare occupations, small area locations, distinctive
+            events, and unique symptom combinations. Aim for "effectively anonymised"—identification risk is
+            sufficiently remote.
+            <a
+              href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/"
+              target="_blank"
+              >ICO Guidance</a
+            >
+          </p>
+
+          <h2>Example scenarios — appropriate vs inappropriate AI consultation</h2>
+          <div class="highlight-box">
+            <p>
+              <strong>1. Appropriate:</strong> "Adult with panic symptoms; no risk flags. Suggest three graded exposure
+              ideas and a practice plan." You provide a generic vignette.
+            </p>
+            <p>
+              <strong>Inappropriate:</strong> Pasting full therapy notes with dates and identifiable details into a
+              consumer chatbot with training enabled.
+            </p>
+          </div>
+
+          <div class="action-items">
+            <h3>Quick verification checklist — before acting on AI advice</h3>
+            <ol>
+              <li>Source check: Are there citations/links to reputable sources? If none, verify manually.</li>
+              <li>Scope check: Does it fit the client's goals, risks, and preferences?</li>
+              <li>Bias check: Watch for gender/ethnic/cultural assumptions.</li>
+              <li>Feasibility check: Time, resources, and homework burden realistic?</li>
+              <li>Documentation: Record that you reviewed and adapted the suggestion.</li>
+            </ol>
+          </div>
+
+          <a href="#" class="back-to-top">↑ Back to Top</a>
+        </section>
+
+        <section id="guide5" class="chapter">
+          <div class="chapter-header">
+            <div class="chapter-number">Chapter 5</div>
+            <h1 class="chapter-title">Deep Research Tools: When & How to Use Them</h1>
+            <div class="reading-time">Estimated reading time: 14 minutes</div>
+            <a
+              href="https://page.gensparksite.com/6b6a17d9-e587-4581-a705-0e3da15de8e3/013015a2-1675-46eb-b7f8-09c484ddfb65/docs_agent/saved/Guide_5_Deep_Research_CORRECTED.html"
+              class="download-link"
+              target="_blank"
+              >Download PDF</a
+            >
+          </div>
+
+          <div class="intro-box">
+            "Deep research" tools plan, search the web, read sources, and synthesise into a referenced report—useful for
+            literature scans, practice updates, and treatment efficacy summaries.
+          </div>
+
+          <h2>What "deep research" means (plain language)</h2>
+          <p>
+            The tool plans, searches, reads multiple sources, and writes an evidence-linked summary with citations.
+            Expect a few minutes per task and still do a human sense check.
+          </p>
+
+          <h2>Current features & pricing (verified)</h2>
+          <ul>
+            <li>
+              <strong>ChatGPT Deep Research:</strong> rolled out to Plus users with agentic browsing and cited reports.
+              <a href="https://chatgpt.com/" target="_blank">ChatGPT</a>
+            </li>
+            <li>
+              <strong>Perplexity Deep Research:</strong> "Research" mode that performs dozens of searches and
+              synthesises a report; Pro is $20/month; free tier exists with lower caps.
+              <a href="https://www.perplexity.ai/pro" target="_blank">Perplexity Pro</a>
+            </li>
+            <li>
+              <strong>Gemini Deep Research:</strong> available at no cost in many regions/languages, and across multiple
+              Workspace editions. <a href="https://gemini.google.com/" target="_blank">Gemini</a>
+            </li>
+          </ul>
+
+          <h2>Real CBT use cases</h2>
+          <ul>
+            <li>Rapid literature map on CBT vs. BA for comorbid depression and insomnia.</li>
+            <li>Guideline check for PTSD updates and exposure protocols.</li>
+            <li>Summarising meta-analyses for a CPD presentation with references.</li>
+          </ul>
+
+          <div class="highlight-box">
+            <h3>Three example prompts (copy/paste and adjust)</h3>
+            <p>
+              <strong>1. Treatment comparison:</strong><br />
+              "Deep research the comparative efficacy of BA vs. CBT in adults with depression and insomnia. Prioritise
+              RCTs and meta-analyses since 2018. Output: 8 bullet summary with effect sizes, key trials, and links. Then
+              list clinical caveats."
+            </p>
+
+            <p>
+              <strong>2. Guideline scan:</strong><br />
+              "Scan UK and international guidelines on adult social anxiety (NICE, APA, WHO). Summarise
+              convergence/divergence in recommended first-line CBT techniques. Provide direct links."
+            </p>
+
+            <p>
+              <strong>3. Practice audit:</strong><br />
+              "Find evidence-based session lengths and homework adherence strategies for panic disorder CBT. Include
+              practical tips therapists can teach in session."
+            </p>
+          </div>
+
+          <a href="#" class="back-to-top">↑ Back to Top</a>
+        </section>
+
+        <section id="guide6" class="chapter">
+          <div class="chapter-header">
+            <div class="chapter-number">Chapter 6</div>
+            <h1 class="chapter-title">NotebookLM vs. ChatGPT vs. Perplexity: Which Tool When?</h1>
+            <div class="reading-time">Estimated reading time: 13 minutes</div>
+            <a
+              href="https://page.gensparksite.com/6b6a17d9-e587-4581-a705-0e3da15de8e3/8a7de37b-7d0f-4794-b24e-1a965e810a56/docs_agent/saved/Guide_6_Tool_Comparison_CORRECTED.html"
+              class="download-link"
+              target="_blank"
+              >Download PDF</a
+            >
+          </div>
+
+          <div class="intro-box">
+            Choose the tool by task, not brand. Here's a one-page table, a decision tree, five CBT scenarios, and how to
+            combine tools effectively.
+          </div>
+
+          <h2>Side-by-side comparison</h2>
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>NotebookLM</th>
+                <th>ChatGPT (Free/Plus)</th>
+                <th>Perplexity (Free/Pro)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Primary use</strong></td>
+                <td>Answers from your uploaded sources with citations</td>
+                <td>General chat; drafting; Plus adds Deep Research</td>
+                <td>Web research with citations; file + web synthesis</td>
+              </tr>
+              <tr>
+                <td><strong>Web browsing</strong></td>
+                <td>No (answers from your sources)</td>
+                <td>Yes; Deep Research (Plus) multi-step web reports</td>
+                <td>Yes; Deep Research style reports</td>
+              </tr>
+              <tr>
+                <td><strong>Data training</strong></td>
+                <td>Personal data not used to train NotebookLM</td>
+                <td>Consumer can opt out; Business/Enterprise not used by default</td>
+                <td>Enterprise not used; individuals can opt out</td>
+              </tr>
+              <tr>
+                <td><strong>Best for</strong></td>
+                <td>Teaching packs, handouts from your own material</td>
+                <td>Drafting, exploring ideas; Plus for research reports</td>
+                <td>Fast evidence scans with source links</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h2>Decision tree — "I need to… → Use this"</h2>
+          <ul>
+            <li>
+              …get answers only from my CBT files? →
+              <a href="https://notebooklm.google.com/" target="_blank">NotebookLM</a>
+            </li>
+            <li>
+              …draft emails/handouts quickly? → <a href="https://chatgpt.com/" target="_blank">ChatGPT</a> (Free);
+              upgrade to Plus if you need Deep Research
+            </li>
+            <li>
+              …scan the web for latest evidence with links? →
+              <a href="https://www.perplexity.ai/" target="_blank">Perplexity</a> (start free)
+            </li>
+            <li>…prepare a CPD talk with recent trials? → ChatGPT Deep Research or Perplexity Pro</li>
+          </ul>
+
+          <h2>Five real scenarios and the right tool</h2>
+          <ol>
+            <li>
+              <strong>Make a 1-page BA handout from your protocol</strong> → NotebookLM generates from your uploaded
+              manual with citations
+            </li>
+            <li>
+              <strong>Update slides with 2023–2025 trials on exposure therapy</strong> → Perplexity or ChatGPT Deep
+              Research
+            </li>
+            <li><strong>Draft parent-friendly psychoeducation email</strong> → ChatGPT Free; human edit tone</li>
+            <li>
+              <strong>Compare NICE vs APA PTSD guidance</strong> → Deep Research mode to compile links, then verify
+            </li>
+            <li><strong>Turn your lecture pack into a podcast for learners</strong> → NotebookLM Audio Overview</li>
+          </ol>
+
+          <a href="#" class="back-to-top">↑ Back to Top</a>
+        </section>
+
+        <section id="guide7" class="chapter">
+          <div class="chapter-header">
+            <div class="chapter-number">Chapter 7</div>
+            <h1 class="chapter-title">Your First Week: Practical Action Plan</h1>
+            <div class="reading-time">Estimated reading time: 20 minutes</div>
+            <a
+              href="https://page.gensparksite.com/6b6a17d9-e587-4581-a705-0e3da15de8e3/d5705254-0c23-43da-9fa1-195ca1ee733f/docs_agent/saved/Guide_7_First_Week_CORRECTED.html"
+              class="download-link"
+              target="_blank"
+              >Download PDF</a
+            >
+          </div>
+
+          <div class="intro-box">
+            Seven short sessions (≈30 minutes each) to set you up with safe, useful AI habits. By the end of the week
+            you'll have a functioning toolkit and confidence with the basics.
+          </div>
+
+          <h2>Day 1–2 (30 min each)</h2>
+          <div class="highlight-box">
+            <p>
+              <strong>Task 1:</strong> Create/secure your Google account. Turn on 2-Step Verification; run Security
+              Check Up. Create Drive folders: "CBT Core," "Handouts," "Teaching."
+            </p>
+            <p>
+              <strong>Task 2:</strong> Build your first
+              <a href="https://notebooklm.google.com/" target="_blank">NotebookLM</a> notebook. Upload 10 high-quality
+              CBT sources; ask 3 questions; generate one Audio Overview. Note the daily caps.
+            </p>
+          </div>
+
+          <h2>Day 3–4 (30 min each)</h2>
+          <div class="highlight-box">
+            <p>
+              <strong>Task 3:</strong> Set up <a href="https://chatgpt.com/" target="_blank">ChatGPT</a> safely. Create
+              account; disable training in
+              <a href="https://help.openai.com/en/articles/7730893-data-controls-faq" target="_blank">Data Controls</a>;
+              try 3 admin tasks (email drafts, clinic policy summary, handout outline).
+            </p>
+            <p>
+              <strong>Task 4:</strong> Trial web research. Ask
+              <a href="https://www.perplexity.ai/" target="_blank">Perplexity</a> (free) to summarise 2023–2025 evidence
+              on an area you teach; save top 3 links.
+            </p>
+          </div>
+
+          <h2>Day 5–7 (30 min each)</h2>
+          <div class="highlight-box">
+            <p>
+              <strong>Task 5:</strong> Compare deep research tools. Run the same prompt in
+              <a href="https://gemini.google.com/" target="_blank">Gemini Deep Research</a> and Perplexity. Check
+              citation quality.
+            </p>
+            <p>
+              <strong>Task 6:</strong> Produce teaching assets. In NotebookLM, generate a Study Guide and a short Audio
+              Overview for students.
+            </p>
+            <p>
+              <strong>Task 7:</strong> Create a reusable, anonymised vignette template for case-related brainstorming in
+              AI. Keep it strictly non-identifiable per
+              <a
+                href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/"
+                target="_blank"
+                >ICO guidance</a
+              >.
+            </p>
+          </div>
+
+          <div class="action-items">
+            <h3>By the end of Week 1 you should confidently be able to</h3>
+            <ul>
+              <li>Ask safe, structured questions in ChatGPT and Perplexity</li>
+              <li>Build and query a NotebookLM notebook from your CBT materials</li>
+              <li>Run one deep research task and verify sources before using them</li>
+            </ul>
+          </div>
+
+          <h2>Troubleshooting — "If X goes wrong, try Y"</h2>
+          <ul>
+            <li>
+              <strong>NotebookLM refuses a file:</strong> Check size (≤200 MB) or text layer; convert scans to OCR
+            </li>
+            <li>
+              <strong>ChatGPT shows odd web results:</strong> Suspect prompt injection—open and check the cited pages;
+              re-run with stricter instructions
+            </li>
+            <li>
+              <strong>Perplexity hits limits:</strong> Retry later or consider
+              <a href="https://www.perplexity.ai/pro" target="_blank">Pro</a> if this is frequent
+            </li>
+          </ul>
+
+          <a href="#" class="back-to-top">↑ Back to Top</a>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <h3>Verified Working URLs - All Links Tested October 2025</h3>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Resource</th>
+            <th>URL</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ChatGPT</td>
+            <td><a href="https://chatgpt.com/" target="_blank">https://chatgpt.com/</a></td>
+            <td>✅ Verified</td>
+          </tr>
+          <tr>
+            <td>NotebookLM</td>
+            <td><a href="https://notebooklm.google.com/" target="_blank">https://notebooklm.google.com/</a></td>
+            <td>✅ Verified</td>
+          </tr>
+          <tr>
+            <td>Perplexity AI</td>
+            <td><a href="https://www.perplexity.ai/" target="_blank">https://www.perplexity.ai/</a></td>
+            <td>✅ Verified</td>
+          </tr>
+          <tr>
+            <td>Gemini</td>
+            <td><a href="https://gemini.google.com/" target="_blank">https://gemini.google.com/</a></td>
+            <td>✅ Verified</td>
+          </tr>
+          <tr>
+            <td>ICO Anonymisation</td>
+            <td>
+              <a
+                href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/"
+                target="_blank"
+                >ICO Guidance</a
+              >
+            </td>
+            <td>✅ Verified</td>
+          </tr>
+          <tr>
+            <td>OpenAI Data Controls</td>
+            <td>
+              <a href="https://help.openai.com/en/articles/7730893-data-controls-faq" target="_blank"
+                >Data Controls FAQ</a
+              >
+            </td>
+            <td>✅ Verified</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <strong>AI Tools for Therapists - Complete Guide Collection</strong><br />
+        All 7 Guides | Created with verified, clickable URLs | October 2025<br />
+        Designed for CBT practitioners using AI tools safely and effectively
+      </p>
+    </footer>
+  </body>
+</html>
